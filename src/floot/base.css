@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@400;600&display=swap");
+
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+}
+
+:root {
+  --background: hsl(225, 22%, 7%);
+  --foreground: hsl(40, 20%, 94%);
+
+  --surface: hsl(225, 14%, 12%);
+  --surface-foreground: hsl(40, 20%, 94%);
+  --sidebar: hsl(225, 18%, 9%);
+  --sidebar-foreground: hsl(40, 20%, 94%);
+  --card: hsl(225, 14%, 11%);
+  --card-foreground: hsl(40, 20%, 94%);
+  --popup: hsl(225, 14%, 13%);
+  --popup-foreground: hsl(40, 20%, 94%);
+
+  --primary: #ffc107;
+  --primary-foreground: hsl(225, 30%, 8%);
+  --secondary: hsl(225, 12%, 17%);
+  --secondary-foreground: hsl(40, 15%, 88%);
+  --accent: hsl(45, 60%, 16%);
+  --accent-foreground: #ffd54f;
+  --muted: hsl(225, 12%, 15%);
+  --muted-foreground: hsl(225, 8%, 60%);
+
+  --success: hsl(152, 55%, 48%);
+  --success-foreground: hsl(152, 60%, 8%);
+  --error: hsl(4, 75%, 60%);
+  --error-foreground: hsl(0, 0%, 100%);
+  --warning: hsl(38, 92%, 55%);
+  --warning-foreground: hsl(38, 90%, 8%);
+  --info: hsl(210, 80%, 62%);
+  --info-foreground: hsl(210, 80%, 8%);
+  --info-hover: hsl(210, 80%, 68%);
+  --info-active: hsl(210, 80%, 56%);
+
+  --border: hsl(225, 12%, 19%);
+
+  --font-family-base: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-family-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-family-monospace: "JetBrains Mono", ui-monospace, monospace;
+  --font-family-cursive: "Bricolage Grotesque", cursive;
+
+  --shadow: 0 1px 2px hsla(225, 40%, 2%, 0.5);
+  --shadow-md: 0 4px 12px hsla(225, 40%, 2%, 0.5);
+  --shadow-lg: 0 16px 40px hsla(225, 40%, 2%, 0.6);
+  --shadow-focus: 0 0 0 3px hsla(45, 100%, 51%, 0.35);
+
+  --radius-sm: 8px;
+  --radius: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-full: 9999px;
+
+  --animation-duration-fast: 120ms;
+  --animation-duration-normal: 200ms;
+  --animation-duration-slow: 320ms;
+
+  --chart-color-1: #ffc107;
+  --chart-color-2: hsl(152, 55%, 48%);
+  --chart-color-3: hsl(210, 80%, 62%);
+  --chart-color-4: hsl(280, 50%, 65%);
+  --chart-color-5: hsl(4, 75%, 60%);
+
+  --content-max-width: 28rem;
+  --bottom-nav-height: 4.25rem;
+}
+
+.dark {
+  --background: hsl(225, 22%, 7%);
+  --foreground: hsl(40, 20%, 94%);
+  --surface: hsl(225, 14%, 12%);
+  --surface-foreground: hsl(40, 20%, 94%);
+  --sidebar: hsl(225, 18%, 9%);
+  --sidebar-foreground: hsl(40, 20%, 94%);
+  --card: hsl(225, 14%, 11%);
+  --card-foreground: hsl(40, 20%, 94%);
+  --popup: hsl(225, 14%, 13%);
+  --popup-foreground: hsl(40, 20%, 94%);
+  --primary: #ffc107;
+  --primary-foreground: hsl(225, 30%, 8%);
+  --secondary: hsl(225, 12%, 17%);
+  --secondary-foreground: hsl(40, 15%, 88%);
+  --accent: hsl(45, 60%, 16%);
+  --accent-foreground: #ffd54f;
+  --muted: hsl(225, 12%, 15%);
+  --muted-foreground: hsl(225, 8%, 60%);
+  --success: hsl(152, 55%, 48%);
+  --success-foreground: hsl(152, 60%, 8%);
+  --error: hsl(4, 75%, 60%);
+  --error-foreground: hsl(0, 0%, 100%);
+  --warning: hsl(38, 92%, 55%);
+  --warning-foreground: hsl(38, 90%, 8%);
+  --info: hsl(210, 80%, 62%);
+  --info-foreground: hsl(210, 80%, 8%);
+  --info-hover: hsl(210, 80%, 68%);
+  --info-active: hsl(210, 80%, 56%);
+  --border: hsl(225, 12%, 19%);
+}

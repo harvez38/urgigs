@@ -1,0 +1,29 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "jsx": "react-jsx",
+    "skipLibCheck": true,
+    "paths": {
+      "react-router-dom": [
+        "./src/shims/react-router-dom.tsx"
+      ],
+      "react-router": [
+        "./src/shims/react-router-dom.tsx"
+      ],
+      "@floot/email": [
+        "./src/runtime/email.ts"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "**/*.spec.tsx",
+    "**/*.example.tsx"
+  ]
+}

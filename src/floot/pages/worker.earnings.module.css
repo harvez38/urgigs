@@ -1,0 +1,193 @@
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.skeletonSm {
+  height: 4.5rem;
+  border-radius: var(--radius-md);
+}
+
+.skeletonLg {
+  height: 8rem;
+  border-radius: var(--radius-md);
+}
+
+.grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.payout {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  padding: var(--spacing-4);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.payoutOn {
+  border-color: color-mix(in srgb, var(--success) 40%, var(--border));
+}
+
+.payoutIcon {
+  font-size: 1.6rem;
+}
+
+.payoutTitle {
+  margin: 0;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.payoutText {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.payoutActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+}
+
+.awaiting {
+  padding: var(--spacing-4);
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--primary) 35%, transparent);
+  color: var(--accent-foreground);
+}
+
+.awaitingTitle {
+  margin: 0 0 2px;
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.total {
+  padding: var(--spacing-6) var(--spacing-4);
+  border-radius: var(--radius-md);
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.totalLabel {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.75;
+}
+
+.totalValue {
+  margin: var(--spacing-1) 0;
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.totalSub {
+  margin: 0;
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.pending {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-4);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--warning) 40%, var(--border));
+}
+
+.pendingLabel {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--warning);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.pendingValue {
+  margin: 2px 0;
+  font-size: 1.5rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.hourglass {
+  font-size: 1.75rem;
+}
+
+.ledgerTitle {
+  margin: var(--spacing-2) 0 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.ledger {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.entry {
+  display: flex;
+  gap: var(--spacing-3);
+  padding: var(--spacing-3) var(--spacing-4);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.entryTitle {
+  margin: 0;
+  font-weight: 700;
+}
+
+.entryMeta {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.entryRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--spacing-1);
+}
+
+.entryAmount {
+  margin: 0;
+  font-weight: 800;
+  color: var(--success);
+  font-variant-numeric: tabular-nums;
+}
+
+.adjusted {
+  margin: var(--spacing-1) 0 0;
+  font-size: 0.75rem;
+  color: var(--warning);
+}
+
+.linkButton {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: underline;
+  cursor: pointer;
+}

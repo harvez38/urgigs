@@ -1,0 +1,88 @@
+.page {
+  min-height: 100dvh;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.top {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: var(--spacing-3) var(--spacing-4);
+  background: color-mix(in srgb, var(--background) 88%, transparent);
+  backdrop-filter: blur(10px);
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  color: var(--muted-foreground);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: var(--spacing-8) var(--spacing-4) var(--spacing-16);
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.updated {
+  margin: var(--spacing-2) 0 var(--spacing-8);
+  color: var(--muted-foreground);
+  font-size: 0.9rem;
+}
+
+.body {
+  line-height: 1.65;
+  color: var(--secondary-foreground);
+}
+
+.body h2 {
+  margin: var(--spacing-8) 0 var(--spacing-2);
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--foreground);
+}
+
+.body p,
+.body ul {
+  margin: 0 0 var(--spacing-3);
+}
+
+.body ul {
+  padding-left: var(--spacing-6);
+}
+
+.body li {
+  margin-bottom: var(--spacing-1);
+}
+
+.body a,
+.links a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.links {
+  margin-top: var(--spacing-12);
+  padding-top: var(--spacing-6);
+  border-top: 1px solid var(--border);
+  color: var(--muted-foreground);
+  font-size: 0.9rem;
+}

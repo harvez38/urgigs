@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "UrGigs",
+    "slug": "urgigs",
+    "version": "1.0.0",
+    "scheme": "urgigs",
+    "platforms": [
+      "web"
+    ],
+    "userInterfaceStyle": "dark",
+    "web": {
+      "output": "server",
+      "bundler": "metro",
+      "favicon": "./public/_cdn/static/9597f79d-639d-4cd9-ab83-d68375826ca9.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

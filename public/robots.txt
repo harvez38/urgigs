@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /worker
+Disallow: /employer
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://urgigs.com/sitemap.xml

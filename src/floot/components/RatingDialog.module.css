@@ -1,0 +1,32 @@
+.stars {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-2);
+  padding-top: var(--spacing-2);
+}
+
+.star {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 2.25rem;
+  line-height: 1;
+  color: var(--muted);
+  cursor: pointer;
+  transition: transform var(--animation-duration-fast) ease, color var(--animation-duration-fast) ease;
+}
+
+.star:hover {
+  transform: scale(1.1);
+}
+
+.on {
+  color: var(--primary);
+}
+
+.label {
+  margin: 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--muted-foreground);
+}

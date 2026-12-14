@@ -1,0 +1,7 @@
+Distinctive thread: "night-shift signal" — the app is a crew board read on a phone between shifts. Deep blue-black ink ground, warm charcoal surfaces, and a single high-visibility amber (#FFC107, safety-signage yellow) that marks only what matters: the primary action, the active tab, money. Everything else is quiet graphite.
+Mode: dark-only (the .dark block mirrors :root).
+Pacing: tight and mobile-first. Single column, max ~28rem content width, compact cards with clear hierarchy; bottom tab bar for role navigation.
+Surfaces: cards are one step lighter than the ground with a hairline border, medium radius (14px), no heavy shadows. Sheets/dialogs rise from the bottom on mobile.
+Type: Bricolage Grotesque for everything — bold condensed weights for headings and pay figures, regular for body. Money and counts use tabular numerals. Status badges are tiny uppercase with letter-spacing.
+Accent discipline: amber fills only primary buttons and active states; amber text marks pay. Status uses muted tints (green success for paid/open, amber warning for pending, red for disputed) at low saturation backgrounds.
+Icons: emoji glyphs as friendly markers (📍 🕐 🚩 ✓ ⭐) plus lucide icons for chrome. Star ratings render as ★★★★☆ in amber.

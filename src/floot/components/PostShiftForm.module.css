@@ -1,0 +1,99 @@
+.estimate {
+  padding: var(--spacing-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--muted);
+}
+
+.estimateTitle {
+  margin: 0 0 var(--spacing-2);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted-foreground);
+}
+
+.estimateRows {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+  font-size: 0.875rem;
+}
+
+.estimateRows > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-3);
+}
+
+.estimateRows dt {
+  color: var(--muted-foreground);
+}
+
+.estimateRows dd {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.estimateTotal {
+  margin-top: var(--spacing-1);
+  padding-top: var(--spacing-2);
+  border-top: 1px solid var(--border);
+  font-weight: 700;
+}
+
+.estimateTotal dt,
+.estimateTotal dd {
+  color: var(--primary) !important;
+}
+
+.estimateNote {
+  margin: var(--spacing-2) 0 0;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-3);
+}
+
+.dateButton {
+  width: 100%;
+  justify-content: flex-start;
+  gap: var(--spacing-2);
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  gap: var(--spacing-3);
+  margin-top: var(--spacing-2);
+}
+
+.actions > * {
+  flex: 1;
+}
+
+.notice {
+  margin: 0;
+  padding: var(--spacing-3);
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--accent-foreground);
+  font-size: 0.85rem;
+}
+
+.noticeLink {
+  color: var(--primary);
+  font-weight: 700;
+  text-decoration: none;
+}

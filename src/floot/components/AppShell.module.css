@@ -1,0 +1,183 @@
+.shell {
+  min-height: 100dvh;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--background) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.headerInner {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: var(--spacing-3) var(--spacing-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-1);
+}
+
+.who {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-right: var(--spacing-2);
+  line-height: 1.2;
+}
+
+.name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  max-width: 9rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.role {
+  font-size: 0.7rem;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+.bell {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  min-width: 1.05rem;
+  height: 1.05rem;
+  padding: 0 4px;
+  border-radius: var(--radius-full);
+  background: var(--error);
+  color: var(--error-foreground);
+  font-size: 0.6rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.main {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: var(--spacing-6) var(--spacing-4) var(--spacing-8);
+}
+
+.withNav {
+  padding-bottom: calc(var(--bottom-nav-height) + var(--spacing-8));
+}
+
+/* Admin has no tab bar and needs room for tables */
+.wide {
+  max-width: 64rem;
+}
+
+.nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  background: var(--sidebar);
+  border-top: 1px solid var(--border);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.navInner {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  height: var(--bottom-nav-height);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.navItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: var(--spacing-1) var(--spacing-3);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--muted-foreground);
+  text-decoration: none;
+  border-radius: var(--radius);
+  transition: color var(--animation-duration-fast) ease;
+}
+
+.navItem:hover {
+  color: var(--foreground);
+}
+
+.active {
+  color: var(--primary);
+}
+
+.drawer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.markRead {
+  align-self: flex-start;
+  padding-left: 0;
+}
+
+.notifList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  overflow-y: auto;
+}
+
+.notif {
+  padding: var(--spacing-3);
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.unread {
+  border-color: color-mix(in srgb, var(--primary) 40%, var(--border));
+  background: var(--accent);
+}
+
+.notifText {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.notifTime {
+  margin: var(--spacing-1) 0 0;
+  font-size: 0.7rem;
+  color: var(--muted-foreground);
+}
+
+.notifSkeleton {
+  height: 3.5rem;
+}
+
+.noNotifs {
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  text-align: center;
+  padding: var(--spacing-8) 0;
+}

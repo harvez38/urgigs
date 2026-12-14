@@ -1,0 +1,35 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+}
+
+.mark {
+  display: grid;
+  place-items: center;
+  background: var(--primary);
+  color: var(--primary-foreground);
+  font-family: var(--font-family-display);
+  font-weight: 800;
+  border-radius: var(--radius);
+}
+
+.word {
+  font-family: var(--font-family-display);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+}
+
+.tagline {
+  margin: 0;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+}
+
+.sm .mark { width: 2rem; height: 2rem; font-size: 1.05rem; }
+.sm .word { font-size: 1.15rem; }
+.md .mark { width: 2.75rem; height: 2.75rem; font-size: 1.4rem; }
+.md .word { font-size: 1.6rem; }
+.lg .mark { width: 4rem; height: 4rem; font-size: 2rem; border-radius: var(--radius-md); }
+.lg .word { font-size: 2.5rem; }

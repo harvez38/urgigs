@@ -1,0 +1,96 @@
+.freeShift {
+  margin: 0;
+  padding: var(--spacing-3) var(--spacing-4);
+  border-radius: var(--radius-md);
+  border: 1px solid color-mix(in srgb, var(--primary) 45%, var(--border));
+  background: var(--accent);
+  color: var(--accent-foreground);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.heroSkeleton {
+  height: 9rem;
+  border-radius: var(--radius-md);
+}
+
+.cardSkeleton {
+  height: 14rem;
+  border-radius: var(--radius-md);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.payment {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  padding: var(--spacing-3);
+  border-radius: var(--radius);
+  background: var(--muted);
+}
+
+.cardIcon {
+  font-size: 1.5rem;
+}
+
+.paymentText {
+  flex: 1;
+}
+
+.cardNumber {
+  margin: 0;
+  font-family: var(--font-family-monospace);
+  font-size: 0.9rem;
+}
+
+.cardMeta {
+  flex: 1;
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.full {
+  width: 100%;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-3);
+}
+
+.formActions {
+  display: flex;
+  gap: var(--spacing-3);
+}
+
+.formActions > * {
+  flex: 1;
+}

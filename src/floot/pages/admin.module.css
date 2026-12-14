@@ -1,0 +1,329 @@
+.deleteButton {
+  color: var(--error);
+  border-color: color-mix(in srgb, var(--error) 40%, var(--border));
+}
+.toggleRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-3);
+  padding: var(--spacing-3) var(--spacing-4);
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+}
+
+.toggleRow:last-child {
+  border-bottom: none;
+}
+
+.toggleSide {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  flex-shrink: 0;
+}
+
+.on,
+.off {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.on {
+  color: var(--success);
+}
+
+.off {
+  color: var(--muted-foreground);
+}
+.modeBanner {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  margin: 0 0 var(--spacing-4);
+  padding: var(--spacing-2) var(--spacing-3);
+  border-radius: var(--radius);
+  background: color-mix(in srgb, var(--warning) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--warning) 35%, transparent);
+  color: var(--warning);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.modeDot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: var(--radius-full);
+  background: var(--warning);
+}
+
+.modeLive {
+  background: color-mix(in srgb, var(--success) 12%, transparent);
+  border-color: color-mix(in srgb, var(--success) 35%, transparent);
+  color: var(--success);
+}
+
+.modeLive .modeDot {
+  background: var(--success);
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: var(--spacing-3);
+  margin-bottom: var(--spacing-6);
+}
+
+.statSkeleton {
+  height: 5.5rem;
+  border-radius: var(--radius-md);
+}
+
+.stat {
+  padding: var(--spacing-4);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.statLabel {
+  margin: 0;
+  font-size: 0.7rem;
+  color: var(--muted-foreground);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.statValue {
+  margin: var(--spacing-1) 0 0;
+  font-size: 1.6rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.accent { color: var(--primary); }
+.danger { color: var(--error); }
+.warn { color: var(--warning); }
+
+.tabs {
+  width: 100%;
+  overflow-x: auto;
+  justify-content: flex-start;
+}
+
+.panel {
+  padding-top: var(--spacing-4);
+}
+
+.search {
+  position: relative;
+  margin-bottom: var(--spacing-3);
+}
+
+.searchIcon {
+  position: absolute;
+  left: var(--spacing-3);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted-foreground);
+  pointer-events: none;
+}
+
+.searchInput {
+  padding-left: 2.25rem;
+}
+
+.table {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  overflow-x: auto;
+}
+
+.tr {
+  display: grid;
+  grid-template-columns: minmax(12rem, 2fr) 1fr 1fr 1fr;
+  align-items: center;
+  gap: var(--spacing-3);
+  min-width: 36rem;
+  padding: var(--spacing-3) var(--spacing-4);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.85rem;
+}
+
+.tr:last-child {
+  border-bottom: none;
+}
+
+.tx {
+  grid-template-columns: minmax(10rem, 2fr) 1.2fr 1.2fr 1fr 0.8fr 0.8fr;
+  min-width: 44rem;
+}
+
+.th {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted-foreground);
+  background: var(--muted);
+}
+
+.right {
+  text-align: right;
+  justify-self: end;
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.userCell {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.strong {
+  font-weight: 600;
+}
+
+.muted {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.emptyRow {
+  margin: 0;
+  padding: var(--spacing-6);
+  text-align: center;
+  color: var(--muted-foreground);
+  font-size: 0.85rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+  gap: var(--spacing-3);
+}
+
+.card {
+  padding: var(--spacing-4);
+  border-radius: var(--radius-md);
+  background: var(--card);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.cardHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-2);
+}
+
+.cardTitle {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.facts {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.8rem;
+  color: var(--muted-foreground);
+}
+
+.facts b {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+.reason {
+  margin: 0;
+  padding: var(--spacing-2) var(--spacing-3);
+  border-radius: var(--radius);
+  background: var(--muted);
+  font-size: 0.85rem;
+}
+
+.cardActions {
+  display: flex;
+  gap: var(--spacing-2);
+}
+
+.cardActions > * {
+  flex: 1;
+}
+
+/* Phones: tabs in a 2x2 grid, table rows become stacked, labelled cards */
+@media (max-width: 640px) {
+  .tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    overflow: visible;
+  }
+
+  .table {
+    overflow: visible;
+  }
+
+  .th {
+    display: none;
+  }
+
+  .tr,
+  .tx {
+    min-width: 0;
+    grid-template-columns: 1fr 1fr;
+    row-gap: var(--spacing-2);
+  }
+
+  .userCell {
+    grid-column: 1 / -1;
+  }
+
+  .tr > [data-label] {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    justify-self: stretch;
+    text-align: left;
+  }
+
+  .tr > [data-label]::before {
+    content: attr(data-label);
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted-foreground);
+  }
+
+  .actionCell {
+    grid-column: 1 / -1;
+    justify-self: stretch;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-2);
+  }
+
+  .actionCell:empty {
+    display: none;
+  }
+
+  .actionCell > * {
+    width: 100%;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}

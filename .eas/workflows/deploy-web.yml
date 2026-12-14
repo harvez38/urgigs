@@ -1,0 +1,14 @@
+# Builds the website and deploys it to Expo Hosting.
+# Run it from the Workflows tab on expo.dev, or with: eas workflow:run deploy-web.yml
+name: Deploy website
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  deploy:
+    name: Deploy to Expo Hosting
+    type: deploy
+    environment: production
+    params:
+      prod: false
