@@ -34,3 +34,22 @@ eas deploy --prod             # production
 ```
 
 The `Deploy website` workflow in `.eas/workflows/deploy-web.yml` does the export and deploy on Expo's servers.
+
+## Database
+
+`db/schema.sql` is the Floot database's schema. On Supabase the app lives in its own `urgigs` schema and
+connects as its own `urgigs_app` role, whose `search_path` is set to `urgigs`, so the code needs no changes:
+
+```sql
+create schema urgigs;
+create role urgigs_app login password '<choose a strong password>';
+grant usage, create on schema urgigs to urgigs_app;
+alter role urgigs_app set search_path = urgigs;
+```
+
+## Tested locally (Dec 14, 2026)
+
+Built with `expo export` and served with `expo serve` against Postgres 16: sign up (worker and business),
+sign in and out, session, profile, worker and employer pages, posting a shift, claiming a spot, the
+employer's notification, and admin pages refusing non-admins. Stripe was in demo mode (no keys).
+Still to check on Expo Hosting itself: the database connection and Stripe calls from its Workers runtime.
